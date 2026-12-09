@@ -14,6 +14,7 @@ jobs:
         with:
           arguments: assembleDebug
           build-root-directory: SmoothCamLiteHD
+                    gradle-version: 8.7
       - uses: actions/upload-artifact@v4
         with:
           name: apk-camera
